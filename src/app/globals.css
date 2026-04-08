@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/* html {
+  font-size: calc(100vw / 1440 * 10);
+  line-height: 1;
+  scroll-behavior: smooth;
+
+  @media (max-width: 550px) {
+      font-size: 10px;
+  }
+
+  @media (max-width: 375px) {
+      font-size: calc(100vw / 375 * 10);
+  }
+} */
+
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('../app/assets/fonts/BebasNeue-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Google Sans Flex Regular";
+  src: url("./assets/fonts/GoogleSansFlex_24pt-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Google Sans Flex Bold";
+  src: url("./assets/fonts/GoogleSansFlex_24pt-Bold.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@theme {
+  /* Colors */
+  --primary-color: #000;
+  --secondary-color: #fff;
+  --color-col-black: #131314; /* Bg Color */
+  --color-col-white: #f0f0f0;
+  --color-col-gray: #CCCFD8;
+  --color-col-gray2: #A5AEB6;
+  --color-col-red: #981B19;
+  --color-col-blue: #356ebd;
+  --color-col-dark: #981B19; /* Text Black Variant - #1e1f20 */
+
+  /* Typeface */
+  --font-bebas: 'Bebas Neue', sans-serif;
+  --font-gsans-b: 'Google Sans Flex Bold', sans-serif;
+  --font-gsans-r: 'Google Sans Flex Regular', sans-serif;
+
+  /* Breakpoints */
+  --breakpoint-sm: 480px;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+    transition: all 0.3s ease-in-out;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--color-col-gray);
+    height: 0.5rem;
+    /* border-radius: 0.5rem; */
+}
+
+::-webkit-scrollbar-track {
+    background: none;
+}
+
+body {
+  background: var(--color-col-black);
+  color: var(--color-col-white);
+  font-family: var(--font-gsans-r);
+  overflow-x: hidden;
+  /* overflow-wrap: break-word; */
+}
+
+button {
+  cursor: pointer;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}

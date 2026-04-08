@@ -1,0 +1,15 @@
+type Props = {
+  text: string;
+  className?: string;
+  onClick: () => void;
+};
+
+function Button({ text, className, onClick }: Props) {
+  return (
+    <button className={`${className}`} onClick={onClick}>
+      {text}
+    </button>
+  );
+}
+
+export default Button;
